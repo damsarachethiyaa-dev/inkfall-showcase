@@ -2,7 +2,9 @@
 
 A black and white anime streaming site, made by Chethiya.
 
-![The page of an INKFALL original show](screenshots/show.webp)
+## [Open the live site](https://damsarachethiyaa-dev.github.io/inkfall-showcase/)
+
+[![The INKFALL home page](screenshots/home.webp)](https://damsarachethiyaa-dev.github.io/inkfall-showcase/)
 
 INKFALL brings together anime that official YouTube channels share for free, next to a set of original shows, comics, games and music made for the site.
 
@@ -20,8 +22,14 @@ INKFALL brings together anime that official YouTube channels share for free, nex
 
 ## Screenshots
 
+[![Rows of anime cards, one showing its description](screenshots/cards.webp)](https://damsarachethiyaa-dev.github.io/inkfall-showcase/)
+
+Point at a card to read what the show is about, play it, save it or put it on a shelf.
+
 | | |
 |---|---|
+| ![All the free series](screenshots/watch.webp) | ![The page of an INKFALL original show](screenshots/show.webp) |
+| Watch free | An original show |
 | ![Choosing who is watching](screenshots/who.webp) | ![Picking a character](screenshots/characters.webp) |
 | Who's watching | 24 characters to pick from |
 | ![A comic page](screenshots/comic.webp) | ![The weekly calendar](screenshots/calendar.webp) |
@@ -37,6 +45,8 @@ INKFALL brings together anime that official YouTube channels share for free, nex
 
 ## About the code
 
-INKFALL is not open source. The code is private, and this page is here to show what it looks like.
+INKFALL is not open source. The source code is private. You are welcome to use the live site.
 
-© 2026 Chethiya. All rights reserved. Please do not copy or reuse the design, drawings or screenshots without permission.
+Anime pictures and videos come from the official YouTube channels and belong to their owners.
+
+© 2026 Chethiya. All rights reserved. Please do not copy or reuse the code, design, drawings or screenshots without permission.
