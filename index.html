@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INKFALL — anime in black and white</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='black'/%3E%3Cpath d='M16 4C21 13 25 17 25 21a9 9 0 0 1-18 0c0-4 4-8 9-17z' fill='white'/%3E%3C/svg%3E">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="inkfall.css">
+<meta name="description" content="A black and white anime streaming site: real anime from official YouTube channels, and original shows, comics, games and music.">
+<meta property="og:title" content="INKFALL">
+<meta property="og:description" content="A black and white anime streaming site: real anime from official YouTube channels, and original shows, comics, games and music.">
+<meta property="og:url" content="https://damsarachethiyaa-dev.github.io/inkfall-showcase/">
+<meta property="og:image" content="https://damsarachethiyaa-dev.github.io/inkfall-showcase/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <a class="logo" href="#/" aria-label="INKFALL home">
+    <svg viewBox="5 2 22 31" aria-hidden="true"><path class="shell" d="M16 2C22 12 27 17 27 22a11 11 0 0 1-22 0C5 17 10 12 16 2z"/><path class="fluid" d="M16 2C22 12 27 17 27 22a11 11 0 0 1-22 0C5 17 10 12 16 2z" fill="currentColor"/></svg>
+    <span class="t">INKFALL</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#/watch"><span class="t">Watch free</span></a>
+    <a href="#/browse?sort=new"><span class="t">New</span></a>
+    <a href="#/browse?sort=popular"><span class="t">Popular</span></a>
+    <a href="#/browse?sort=simulcast"><span class="t">Simulcast</span></a>
+    <div class="menu">
+      <button type="button" class="drop" data-menu="catMenu" data-page="az calendar music" aria-expanded="false" aria-controls="catMenu"><span class="t">Categories</span></button>
+      <div id="catMenu" class="panel lead-in" hidden></div>
+    </div>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="#/read"><span class="t">Comics</span></a>
+    <a href="#/games"><span class="t">Games</span></a>
+    <div class="menu">
+      <button type="button" class="drop" data-menu="newsMenu" data-page="news" aria-expanded="false" aria-controls="newsMenu"><span class="t">News</span></button>
+      <div id="newsMenu" class="panel" hidden><a href="#/news">All news</a><a href="#/news?kind=Updates">Updates</a><a href="#/news?kind=Guides">Guides</a></div>
+    </div>
+    <a href="#/welcome"><span class="t">Plans</span></a>
+    <i class="line" aria-hidden="true"></i>
+  </nav>
+  <div class="tools">
+    <a href="#/search" aria-label="Search">
+      <svg viewBox="0 0 24 24"><g><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></g></svg>
+    </a>
+    <a href="#/list" aria-label="My list">
+      <svg viewBox="0 0 24 24"><path class="ink" d="M6 3h12v18l-6-4-6 4z"/><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+      <span class="count" hidden></span>
+    </a>
+    <div class="menu me">
+      <button type="button" id="meBtn" data-menu="meMenu" aria-expanded="false" aria-controls="meMenu"></button>
+      <div id="meMenu" class="panel" hidden></div>
+    </div>
+    <button type="button" class="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+<main id="main"></main>
+<footer>
+  <div class="foot">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#/" aria-label="INKFALL home"><svg class="wordmark" viewBox="0 0 1012 136" role="img" aria-label="INKFALL" fill="currentColor" fill-rule="evenodd"><g transform="translate(0)"><path style="--i:0" d="M0 0h31v136H0z"/></g><g transform="translate(62.5)"><path style="--i:1" d="M0 0h36l65 90V0h31v136H96L31 46v90H0z"/></g><g transform="translate(226)"><path style="--i:2" d="M0 0h31v53h32L96 0h36L91 67l41 69H96L63 82H31v54H0z"/></g><g transform="translate(389.5)"><path style="--i:3" d="M0 0h131v28H31v25h82v30H31v53H0z"/></g><g transform="translate(553)"><path style="--i:4" d="M0 30C0 12 12 0 30 0h72c18 0 30 12 30 30v106h-31V92H31v44H0zM31 29v34h70V29z"/></g><g transform="translate(716.5)"><path style="--i:5" d="M0 0h31v106h101v30H0z"/></g><g transform="translate(880)"><path style="--i:6" d="M0 0h31v106h101v30H0z"/></g></svg></a>
+        <p>Free anime from official channels, and originals drawn in ink.</p>
+      </div>
+      <nav class="foot-cols" aria-label="Footer"><div style="--n:0"><h2>Watch</h2><a href="#/watch">Watch free</a><a href="#/browse?sort=new">New</a><a href="#/browse?sort=popular">Popular</a><a href="#/browse?sort=simulcast">Simulcast</a><a href="#/calendar">Calendar</a><a href="#/az">All shows A–Z</a></div><div style="--n:1"><h2>Explore</h2><a href="#/music">Music</a><a href="#/read">Comics</a><a href="#/games">Games</a><a href="#/news">News</a><a href="#/welcome">Plans</a></div><div style="--n:2"><h2>Yours</h2><a href="#/list">My list</a><a href="#/list/shelves">Shelves</a><a href="#/list/history">History</a><a href="#/settings">Settings</a><a href="#/profiles">Switch profile</a></div></nav>
+    </div>
+  </div>
+  <div class="strip">
+    <canvas id="dots" aria-hidden="true"></canvas>
+    <div class="strip-in">
+      <span>© 2026 INKFALL</span>
+      <nav aria-label="About this site"><a href="#/about">About</a><a href="#/about/privacy">Privacy</a><a href="#/about/credits">Credits</a><a href="#/settings">Your data</a></nav>
+      <button type="button" data-top="1">Back to top <span aria-hidden="true">↑</span></button>
+    </div>
+  </div>
+</footer>
+<div id="player" role="dialog" aria-modal="true" aria-labelledby="pTitle" hidden></div>
+<dialog id="dlg"></dialog>
+<div id="deck" role="region" aria-label="Music player" hidden></div>
+<div id="toast" role="status"></div>
+<script src="inkfall.js"></script>
+</body>
+</html>
